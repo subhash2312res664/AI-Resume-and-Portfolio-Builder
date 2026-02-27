@@ -1,5 +1,7 @@
 # 🚀 AI Resume & Portfolio Builder
 
+**[Live Demo: Try the App Here!](https://ai-resume-builder0.streamlit.app/)**
+
 An interactive web application powered by Generative AI that helps students and professionals instantly generate tailored, ATS-friendly resumes, compelling cover letters, and customized portfolio architectures. 
 
 ## 🌟 Features
@@ -18,5 +20,5 @@ An interactive web application powered by Generative AI that helps students and 
 
 1. **Clone the repository:**
    ```bash
-   git clone 
-   cd ai-career-builder
+   git clone [https://github.com/subhash2312res664/AI-Resume-and-Portfolio-Builder.git](https://github.com/subhash2312res664/AI-Resume-and-Portfolio-Builder.git)
+   cd AI-Resume-and-Portfolio-Builder
